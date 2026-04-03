@@ -26,15 +26,17 @@ const GalleryPage = () => {
   const [selected, setSelected] = useState<number | null>(null);
 
   return (
-    <main className="pt-20">
-      <section className="section-padding text-center">
-        <SectionReveal>
+    <main>
+      <section className="relative h-[60vh] w-full overflow-hidden">
+        <img src={spreadImg} alt="Gallery hero" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/30" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <p className="text-xs tracking-[0.3em] uppercase text-primary mb-3">Visual Journey</p>
           <h1 className="font-display text-5xl md:text-6xl mb-4">Gallery</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
             A glimpse into the world of Connective — our bowls, our booths, our craft.
           </p>
-        </SectionReveal>
+        </div>
       </section>
 
       <section className="max-w-7xl mx-auto px-6 lg:px-12 pb-24">

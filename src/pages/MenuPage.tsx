@@ -1,4 +1,5 @@
 import SectionReveal from "@/components/SectionReveal";
+import heroImg from "@/assets/hero-ramen.jpg";
 import tonkotsuImg from "@/assets/tonkotsu-ramen.jpg";
 import shoyuImg from "@/assets/shoyu-ramen.jpg";
 import veganImg from "@/assets/vegan-ramen.jpg";

@@ -1,17 +1,20 @@
 import { Facebook, Instagram, Youtube, MapPin, Phone, Mail, Clock } from "lucide-react";
 import SectionReveal from "@/components/SectionReveal";
+import interiorImg from "@/assets/interior-booth.jpg";
 
 const ContactPage = () => {
   return (
-    <main className="pt-20">
-      <section className="section-padding text-center">
-        <SectionReveal>
+    <main>
+      <section className="relative h-[60vh] w-full overflow-hidden">
+        <img src={interiorImg} alt="Contact hero" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/30" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <p className="text-xs tracking-[0.3em] uppercase text-primary mb-3">Get in Touch</p>
           <h1 className="font-display text-5xl md:text-6xl mb-4">Contact</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
             Questions, private events, or just want to say hello — we'd love to hear from you.
           </p>
-        </SectionReveal>
+        </div>
       </section>
 
       <section className="max-w-6xl mx-auto px-6 lg:px-12 pb-12">
