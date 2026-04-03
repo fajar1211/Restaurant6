@@ -1,4 +1,5 @@
 import SectionReveal from "@/components/SectionReveal";
+import heroImg from "@/assets/hero-ramen.jpg";
 import tonkotsuImg from "@/assets/tonkotsu-ramen.jpg";
 import shoyuImg from "@/assets/shoyu-ramen.jpg";
 import veganImg from "@/assets/vegan-ramen.jpg";
@@ -52,16 +53,18 @@ const drinks = [
 
 const MenuPage = () => {
   return (
-    <main className="pt-20">
+    <main>
       {/* Hero */}
-      <section className="section-padding text-center">
-        <SectionReveal>
+      <section className="relative h-[60vh] w-full overflow-hidden">
+        <img src={heroImg} alt="Ramen menu hero" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/30" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <p className="text-xs tracking-[0.3em] uppercase text-primary mb-3">Our Offerings</p>
           <h1 className="font-display text-5xl md:text-6xl mb-4">The Menu</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
             Each bowl is a meditation — handmade noodles, hours-long broths, and toppings crafted with intention.
           </p>
-        </SectionReveal>
+        </div>
       </section>
 
       {/* Ramen */}
